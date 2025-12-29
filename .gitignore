@@ -73,3 +73,6 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+.idea
+Content/FirstGameInUE5_Source.zip
+Plugins/Developer/RiderLink
